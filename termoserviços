@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termos de Serviço - Rastreamento Campanhas</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 40px;
+      line-height: 1.7;
+      color: #333;
+      background-color: #fafafa;
+    }
+    h1, h2 {
+      color: #111;
+    }
+    h1 {
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 8px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    footer {
+      border-top: 1px solid #ddd;
+      margin-top: 60px;
+      padding-top: 20px;
+      font-size: 14px;
+      color: #666;
+    }
+    a {
+      color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>Termos de Serviço – Rastreamento Campanhas</h1>
+  <p><strong>Última atualização:</strong> 29 de outubro de 2025</p>
+
+  <section>
+    <p>Bem-vindo ao <strong>Rastreamento Campanhas</strong>, um serviço voltado para monitorar, analisar e otimizar campanhas publicitárias em plataformas como o Meta Ads.</p>
+    <p>Ao acessar ou utilizar o aplicativo, você concorda com estes Termos de Serviço (“Termos”). Caso não concorde, não utilize o serviço.</p>
+  </section>
+
+  <section>
+    <h2>1. Aceitação dos Termos</h2>
+    <p>Ao criar uma conta ou usar o aplicativo, você confirma que leu, entendeu e concorda em cumprir estes Termos, bem como a <a href="https://m81ads.github.io/politica-de-privacidade/" target="_blank">Política de Privacidade</a>.</p>
+  </section>
+
+  <section>
+    <h2>2. Descrição do Serviço</h2>
+    <p>O <strong>Rastreamento Campanhas</strong> oferece ferramentas para acompanhamento e análise de resultados de anúncios digitais, auxiliando empresas e profissionais a melhorar o desempenho de suas campanhas de mídia paga.</p>
+  </section>
+
+  <section>
+    <h2>3. Cadastro e Responsabilidade do Usuário</h2>
+    <p>Para utilizar o serviço, o usuário deve fornecer informações verdadeiras e atualizadas. Você é responsável por manter a confidencialidade das credenciais de acesso e por todas as atividades realizadas em sua conta.</p>
+  </section>
+
+  <section>
+    <h2>4. Uso Permitido</h2>
+    <p>O usuário se compromete a utilizar o aplicativo apenas para fins legais, respeitando as leis de proteção de dados e os direitos de terceiros. É proibido utilizar o sistema para atividades ilícitas, fraude de cliques ou monitoramento não autorizado de contas alheias.</p>
+  </section>
+
+  <section>
+    <h2>5. Propriedade Intelectual</h2>
+    <p>Todo o conteúdo, código e design do <strong>Rastreamento Campanhas</strong> pertencem à <strong>m81ads</strong> e estão protegidos por leis de direitos autorais e propriedade intelectual. O uso indevido poderá resultar em ações legais.</p>
+  </section>
+
+  <section>
+    <h2>6. Limitação de Responsabilidade</h2>
+    <p>O serviço é fornecido “como está”, sem garantias de disponibilidade contínua ou precisão absoluta dos dados coletados. A <strong>m81ads</strong> não se responsabiliza por perdas financeiras, interrupções de anúncios ou inconsistências causadas por alterações nas APIs do Meta Ads ou falhas externas.</p>
+  </section>
+
+  <section>
+    <h2>7. Privacidade e Dados</h2>
+    <p>O tratamento dos dados segue os princípios descritos na <a href="https://m81ads.github.io/politica-de-privacidade/" target="_blank">Política de Privacidade</a>. O usuário consente com o uso das informações coletadas para fins de análise e melhoria dos serviços.</p>
+  </section>
+
+  <section>
+    <h2>8. Alterações nos Termos</h2>
+    <p>A <strong>m81ads</strong> pode modificar estes Termos a qualquer momento, publicando uma nova versão nesta página. É responsabilidade do usuário revisar periodicamente este documento.</p>
+  </section>
+
+  <section>
+    <h2>9. Encerramento de Conta</h2>
+    <p>A <strong>m81ads</strong> reserva-se o direito de suspender ou encerrar contas que violem estes Termos, sem aviso prévio.</p>
+  </section>
+
+  <section>
+    <h2>10. Contato</h2>
+    <p>Dúvidas sobre estes Termos podem ser enviadas para:</p>
+    <p><strong>E-mail:</strong> contato@m81ads.com.br</p>
+  </section>
+
+  <footer>
+    <p><strong>Rastreamento Campanhas</strong><br>
+    © 2025 m81ads – Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
